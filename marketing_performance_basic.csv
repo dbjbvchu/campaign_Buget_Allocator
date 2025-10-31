@@ -1,0 +1,11 @@
+date,channel,campaign,creative,spend,impressions,clicks,conversions,revenue
+2025-10-01,Google,Brand Awareness,Creative_A,1200,50000,2500,150,4000
+2025-10-01,Meta,Lead Generation,Creative_B,1000,42000,2100,130,3500
+2025-10-01,Display,Retargeting,Creative_C,800,30000,1200,90,2200
+2025-10-01,Email,Newsletter,Creative_D,400,15000,600,50,1000
+2025-10-01,SEO,Organic Boost,Creative_E,600,20000,900,70,1500
+2025-10-02,Google,Brand Awareness,Creative_A,1100,48000,2400,140,3800
+2025-10-02,Meta,Lead Generation,Creative_B,950,41000,2000,120,3300
+2025-10-02,Display,Retargeting,Creative_C,780,29000,1100,85,2100
+2025-10-02,Email,Newsletter,Creative_D,420,16000,620,55,1050
+2025-10-02,SEO,Organic Boost,Creative_E,620,21000,940,72,1520
